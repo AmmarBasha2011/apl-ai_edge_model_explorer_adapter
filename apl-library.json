@@ -1,0 +1,20 @@
+{
+  "name": "ai_edge_model_explorer_adapter",
+  "package": "ai_edge_model_explorer_adapter",
+  "version": "1.0.0",
+  "title": "مكتبة ai_edge_model_explorer_adapter — مكتبة ai_edge_model_explorer_adapter للغة APL للغة APL",
+  "description": "مكتبة ai_edge_model_explorer_adapter للغة APL. كلمات عربية للغة APL تلف حزمة ai_edge_model_explorer_adapter.",
+  "entry": "ai_edge_model_explorer_adapter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai_edge_model_explorer_adapter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai_edge_model_explorer_adapter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai_edge_model_explorer_adapter"
+}
