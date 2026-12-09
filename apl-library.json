@@ -3,7 +3,7 @@
  "package": "ai_edge_model_explorer_adapter",
  "version": "1.0.0",
  "title": "مكتبة ai_edge_model_explorer_adapter للغة APL",
- "description": "مكتبة ai_edge_model_explorer_adapter للغة APL. كلمات عربية للغة APL تلف حزمة ai_edge_model_explorer_adapter.",
+ "description": "تحويل الموديلات لعرضها في Model Explorer بأسماء عربية: من SavedModel أو GraphDef إلى JSON.",
  "entry": "ai_edge_model_explorer_adapter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
